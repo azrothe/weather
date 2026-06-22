@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather</title>
+<script defer src="main.js"></script></head>
+<body>
+    <header>
+        <h1>Weather</h1>
+        <form class="city-form">
+            <label htmlFor="location">Enter a Location:</label>
+            <input type="text" id="location" name="location">
+            <button>Submit</button>
+        </form>
+    </header>
+    <div class="weather-output-container">
+        <div class="weather-info-container">
+            <div class="weather-line">
+                <p class="line-title">City</p>
+                <p id="city" class="weather-data">--</p>
+            </div>
+            <div class="weather-line">
+                <p class="line-title">Description</p>
+                <p id="description" class="weather-data">--</p>
+            </div>
+            <div class="weather-line">
+                <p class="line-title">Conditions</p>
+                <p id="conditions" class="weather-data">--</p>
+            </div>
+            <div class="weather-line">
+                <p class="line-title">Temperature</p>
+                <p id="temperature" class="weather-data">--</p>
+            </div>
+            <div class="weather-line">
+                <p class="line-title">Dew Point</p>
+                <p id="dew-point" class="weather-data">--</p>
+            </div>
+            <div class="weather-line">
+                <p class="line-title">Chance of Precipitation</p>
+                <p id="chance-of-precipitation" class="weather-data">--</p>
+            </div>
+        </div>
+        <div class="weather-img-container">
+            <img class="weather-img">
+        </div>
+    </div>
+</body>
+</html>
